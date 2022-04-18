@@ -60,3 +60,16 @@ https://www.khanacademy.org/science/biology/macromolecules/proteins-and-amino-ac
 Again the specifics of interactions in that video are not important.
 
 With a more thorough understanding of what a protein is and where it comes from, we can look into [how genes slot into a DNA strand](https://gyazo.com/ccaaca580d3526becb5b0c9097cf143c). 
+
+The above diagram includes many new concepts that I will cover one by one.
+
+Firstly is the idea of a promoter. A promoter is a region of DNA that is recognised by proteins in the cell that make up the 'transcription machinery', it is essentially a big flag in the genome saying LOOK HERE ARE SOME PROTEINS WE CAN MAKE, START MAKING mRNA FOR THEM.
+
+What follows is the operator. An operator is a region of DNA where proteins can bind to help recruit that transcription machinery or prevent it binding as a way to augment the amount of mRNA and therefore protein produced. They are not relevant to this project. The proteins that bind are the 'regulatory genes' found to the left of the operon in the diagram, by extension these aren't relevant.
+
+The operon is a more fundamental concept that I think is important to understand for this project. It is essentially a set of genes that are all transcribed from the same operon into the same piece of messenger RNA (mRNA), from which their proteins are derived separately. 
+
+To understand how the cell knows from this mRNA how to make each individual protein, we need to look at the [genetic code](https://gyazo.com/f9dd1c9d619f5c8cb56abaa33da05889). As touched on in the khan academy video, three letters un a row code for a single amino acid. Arguably the most important of these three letters is the sequence ATG, which codes for the amino acid methionine. Alongside being the only codon encoding methionine, it is also called the START codon as this is where the protein production machinery of the cell knows to start making a protein form. In the same vein, there are a series of STOP codons that the cell uses to stop making a protein. A single mRNA may therefore have a START codon, then a STOP, then a START for a new protein and so on. A single operon can encode several genes. This allows for these genes to be regulated together by sharing an operator, allowing for their expression at the same time in response to a single stimulus. This idea of genes clustering under an operon together is one of the fundamental concepts we will exploit for gene discovery in this project.
+
+# But why cluster?
+
