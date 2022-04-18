@@ -18,3 +18,4 @@ Bacteriophages (or phages) are what we can consider a typical 'virus' in the sen
 
 Conjugative plasmids are small rings of DNA that the hosts treats as a 'chromosome'. They replicate within the host and are passed onto the host's offspring upon cell division. They encode genes to make something called a 'pilus' which is essentially (a long rod the bacteria sticks into other bacteria)[https://gyazo.com/4a0fa2bd00befecc0dc1009934d7c140], through which copies of the conjugative plasmid can be injected to spread the plasmid further. It is speculated that Jack's penis evolved from these microscopic sex organs.
 
+Transposons are genes that encode machinery that replicates the gene itself, allowing it to spread to other locations in the host's genome, onto plasmids or even phage genomes that might have infected the cell. These charismatic little guys are cool, but for the purposes of this project pretty much completely irrelevant.
