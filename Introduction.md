@@ -35,3 +35,11 @@ https://www.khanacademy.org/science/biology/macromolecules/nucleic-acids/v/rna-t
 
 This video is useful for gaining an understanding of what exactly a gene might be. It also goes into detail on the process of 'transcription' and 'translation', whilst this is fundamental biology understanding it is not necessary for this project. Understanding that information in DNA is used to generate proteins IS important, and understanding the role of RNA as an intermediary in this process can be useful to get a grasp on how this occurs.
 
+https://www.khanacademy.org/science/biology/macromolecules/nucleic-acids/v/molecular-structure-of-dna
+
+The only important take away from this video is the difference between 5 prime (5") and 3 prime (3") ends of DNA and how this provides directionality when reading DNA. When reading DNA sequences they will always go from 5" -> 3" when reading from left to right. This is reiterated in more detail in the following video, providing a full explanation of this directionality:
+
+https://www.khanacademy.org/science/biology/macromolecules/nucleic-acids/v/antiparallel-structure-of-dna-strands
+
+After this video, the final video in the series on the structure of RNA is not important to this project and can be ignored.
+
