@@ -19,3 +19,19 @@ Bacteriophages (or phages) are what we can consider a typical 'virus' in the sen
 Conjugative plasmids are small rings of DNA that the hosts treats as a 'chromosome'. They replicate within the host and are passed onto the host's offspring upon cell division. They encode genes to make something called a 'pilus' which is essentially (a long rod the bacteria sticks into other bacteria)[https://gyazo.com/4a0fa2bd00befecc0dc1009934d7c140], through which copies of the conjugative plasmid can be injected to spread the plasmid further. It is speculated that Jack's penis evolved from these microscopic sex organs.
 
 Transposons are genes that encode machinery that replicates the gene itself, allowing it to spread to other locations in the host's genome, onto plasmids or even phage genomes that might have infected the cell. These charismatic little guys are cool, but for the purposes of this project pretty much completely irrelevant.
+
+In conclusion, we are looking at prokaryotes being attacked by phages and conjugative plasmids. The prokaryotes are encoding immune systems in their genomes whilst the phages and conjugative plasmids are encoding defence inhibitors.
+
+# But what is really going on here?
+
+Now we know who the big players in this conflict are, it is probably best we go back to the basics of biology to build up a more complete understanding of what these genomes look like and how we might go about identifying these genes.
+
+For this I will refer you to Khan academy:
+https://www.khanacademy.org/science/biology/macromolecules/nucleic-acids/v/dna-deoxyribonucleic-acid
+
+It is important to note that when we are considering prokaryotes, they typically have only 1 circular chromosome in the region of 5 million base pairs, less complex than his example of the human genome.
+
+https://www.khanacademy.org/science/biology/macromolecules/nucleic-acids/v/rna-transcription-and-translation
+
+This video is useful for gaining an understanding of what exactly a gene might be. It also goes into detail on the process of 'transcription' and 'translation', whilst this is fundamental biology understanding it is not necessary for this project. Understanding that information in DNA is used to generate proteins IS important, and understanding the role of RNA as an intermediary in this process can be useful to get a grasp on how this occurs.
+
