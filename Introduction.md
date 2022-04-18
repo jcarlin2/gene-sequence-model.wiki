@@ -43,3 +43,12 @@ https://www.khanacademy.org/science/biology/macromolecules/nucleic-acids/v/antip
 
 After this video, the final video in the series on the structure of RNA is not important to this project and can be ignored.
 
+Moving onto a new video series from Khan academy, we can see gain an understanding of the nature of proteins. The following is the lesson's introduction:
+
+https://www.khanacademy.org/science/biology/macromolecules/proteins-and-amino-acids/v/introduction-to-amino-acids
+
+The actual structure of these molecules doesn't really matter, but the central dogma that is reiterated at the start is important, as is an appreciation of how amino acid R groups contribute to protein function.
+
+Further on in this series, it is useful to watch the video on protein structure:
+
+https://www.khanacademy.org/science/biology/macromolecules/proteins-and-amino-acids/v/overview-of-protein-structure
