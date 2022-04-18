@@ -52,3 +52,11 @@ The actual structure of these molecules doesn't really matter, but the central d
 Further on in this series, it is useful to watch the video on protein structure:
 
 https://www.khanacademy.org/science/biology/macromolecules/proteins-and-amino-acids/v/overview-of-protein-structure
+
+The nature of these interactions doesn't matter, what matters from this video is an appreciation of how simple amino acid structures yield functionality from the aggregation of their characteristics such as electric charge, hydrophobicity and acidity etc. This is reiterated and reinforced in the subsequent video:
+
+https://www.khanacademy.org/science/biology/macromolecules/proteins-and-amino-acids/v/tertiary-structure-of-proteins
+
+Again the specifics of interactions in that video are not important.
+
+With a more thorough understanding of what a protein is and where it comes from, we can look into [how genes slot into a DNA strand](https://gyazo.com/ccaaca580d3526becb5b0c9097cf143c). 
