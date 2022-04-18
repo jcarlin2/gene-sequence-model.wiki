@@ -7,4 +7,14 @@ Just as the prokaryotic hosts have continued to evolve new defences, we are just
 The aim of this project is to gain a more comprehensive understanding of how known defence inhibitor genes group and cluster together within the genomes of prokaryotic viruses (bacteriophages and conjugative plasmids), and use this understanding as a means to identify novel defence inhibitors and novel clusters of defence inhibitors within the genomes of bacteriophages and conjugative plasmids.
 
 ----
+# What is going on here?
+
+To gain an understanding of the interactions we will be studying, it is best to first look at who the key players are in this arms race. When we look at the three domains of the [tree of life](https://gyazo.com/bf740c68af259e4851fd2e36fd892fef), we see that there is a clear division between simple and complex life where the eukaryotic organisms (e.g plants, fungi, humans) divide from the prokaryotic organisms (e.g Bacteria and Archea). Whilst the difference between Bacteria and Archea is an important scientific distinction (especially considering that eukaryotes arose from within Archea), when we look at the immune systems of Bacteria, Archea and Eukaryotes, the immune systems of Bacteria and Archea are 'mostly similar' and when we look at the predators of these systems we see again more similarities than differences. Therefore, when we consider the 'host genomes' that encode immune defences it is the genomes of these organisms that we are referring to.
+
+In comparison, the predators of these systems are a diverse bunch that fall broadly under the term 'Mobile Genetic Elements' or MGEs. These are:
+Bacteriophages, Conjugative Plasmids and Transposons. 
+
+Bacteriophages (or phages) are what we can consider a typical 'virus' in the sense that they can infect a cell, replicate within the cell and then escape from the cell to infect the rest of the surrounding prokaryotes. An important point to remember when thinking about phages is that they can merge their DNA into the genomes of their hosts, meaning many genomes of many prokaryotes that have been sequenced actually contain phages, these phages are termed 'integrated prophages' or simply prophages. 
+
+Conjugative plasmids are small rings of DNA that the hosts treats as a 'chromosome'. They replicate within the host and are passed onto the host's offspring upon cell division. They encode genes to make something called a 'pilus' which is essentially (a long rod the bacteria sticks into other bacteria)[https://gyazo.com/4a0fa2bd00befecc0dc1009934d7c140], through which copies of the conjugative plasmid can be injected to spread the plasmid further. It is speculated that Jack's penis evolved from these microscopic sex organs.
 
