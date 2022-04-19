@@ -97,4 +97,21 @@ Just as how we see defence genes cluster together, we see the same thing happen 
 
 6. With our dataset now reduced to pfmas of unknown function that co-cluster in defence inhibitor islands we will take each pfam and search in prokaryotic genomes in which they are found in integrated prophages and determine the % frequency with which certain immune systems are found. if a defence inhibitor is found frequently with a certain immune system, the fact that integrated prophage carrying that gene has been able to invade prokaryotes carrying that particular immune system with high frequency is indicative of the fact that the pfam targets that immune system in particular. It is at this point that I am concerned about the breadth of pfam groups as defence inhibitors targeting multiple different immune systems may appear within a single pfam. We can mess around and optimise search radius at this point.
 
-7. With a dataset of defence inhibitors and their likely targeted immune systems identified, the work now becomes pertinent to my own PhD. I study CRISPR/Cas immune systems in particular, which capture small sections of invading viral DNA and integrate it into their genome to use as a guide for the targeted destruction of future invading DNA. Viruses are known to inhibit this by targeting the destruction machinery, this is known, but I am after inhibitors of the first step where DNA is integrated to use as a guide. To distinguish between those that target each stage in the machinery we can seach for the propsensity of these genomes containing these systems to contain self targetting spacers. I will explain this properly in due time.
+7. With a dataset of defence inhibitors and their likely targeted immune systems identified, the work now becomes pertinent to my own PhD. I study CRISPR/Cas immune systems in particular, which capture small sections of invading viral DNA and integrate it into their genome to use as a guide for the targeted destruction of future invading DNA. Viruses are known to inhibit this by targeting the destruction machinery, this is known, but I am after inhibitors of the first step where DNA is integrated to use as a guide. To distinguish between those that target each stage in the machinery we can seach for the propensity of these genomes containing these systems to contain self targeting spacers. I will explain this properly in due time.
+
+----
+
+#Our approach in more detail
+
+To begin, we need two datasets.
+
+The first is a dataset of known defence inhibitors, which I will assemble from the literature in a google doc.
+
+The second is a dataset of phage genomes. Handily, [this](https://www.sciencedirect.com/science/article/pii/S0092867421000726) one is at hand and [publicly available](https://www.sanger.ac.uk/data/gut-phage-database/). This database is stored in GFF format, which is a way of storing DNA sequences and their annotations in a giant table. [Here](https://www.youtube.com/watch?v=hiRXtxcTn_I&t=931s) is an explanation of these files. 
+
+Our data GFF files look like [this](https://gyazo.com/8ca64c8cfe22af73b387c687ab3e0fe7). The only relevant columns here are V4, V5, V7, V8 and V9.
+At the bottom of the table in column 1 is the full FASTA sequence of DNA. A FASTA sequence is a DNA nucleotide sequence in the + direction of A T G and C.
+
+Columns V4 and V5 delineate the bounds in which a coding gene (CDS) is found, V7 tells us if it is going forward on the + strand or backwards on the - strand. V8 tells us the reading frame, thankfully for this all the bounds are given in the correct reading frame. Finally V9 gives information on the protein itself, such as what it is hypothesised to do based on previous homology searches, this is useful to keep our hands on anyway.
+
+We will need to take the coding sequences for each of these genes for each of these genomes (likely about 1,000,000 genes total) and build a database of them. This database will be used to search for our known defence inhibitors and homologous proteins [using BLAST](https://www.ncbi.nlm.nih.gov/tools/gbench/tutorial18/).
