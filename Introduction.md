@@ -115,3 +115,5 @@ At the bottom of the table in column 1 is the full FASTA sequence of DNA. A FAST
 Columns V4 and V5 delineate the bounds in which a coding gene (CDS) is found, V7 tells us if it is going forward on the + strand or backwards on the - strand. V8 tells us the reading frame, thankfully for this all the bounds are given in the correct reading frame. Finally V9 gives information on the protein itself, such as what it is hypothesised to do based on previous homology searches, this is useful to keep our hands on anyway.
 
 We will need to take the coding sequences for each of these genes for each of these genomes (likely about 1,000,000 genes total) and build a database of them. This database will be used to search for our known defence inhibitors and homologous proteins [using BLAST](https://www.ncbi.nlm.nih.gov/tools/gbench/tutorial18/).
+
+The above gyaz of an open GFF file is from one I opened in R, however if you want to handle them in python then the [package gffutils](https://pythonhosted.org/gffutils/) is likley going to prove valuable.
