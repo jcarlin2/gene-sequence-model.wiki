@@ -117,3 +117,5 @@ Columns V4 and V5 delineate the bounds in which a coding gene (CDS) is found, V7
 We will need to take the coding sequences for each of these genes for each of these genomes (likely about 1,000,000 genes total) and build a database of them. This database will be used to search for our known defence inhibitors and homologous proteins [using BLAST](https://www.ncbi.nlm.nih.gov/tools/gbench/tutorial18/).
 
 The above gyaz of an open GFF file is from one I opened in R, however if you want to handle them in python then the [package gffutils](https://pythonhosted.org/gffutils/) is likley going to prove valuable.
+
+The file type this database will be kept as is the FASTA file format, for our purposes we would most likely want to keep the genetic content in the form of amino acid sequences as opposed to nucleotide sequences as we will want to be looking at protein homology down the line. It's here that my understanding of how we proceed becomes patchy but we can talk about it in more detail in the presentation.
